@@ -1,1 +1,1 @@
-# Healthcare Parking Management Services
+A Clarity smart contract for comprehensive healthcare parking facility management. Enables operators to track parking spaces, manage valet services, record revenue transactions, and monitor patient experience metrics. The platform integrates valet coordination, occupancy optimization, and real-time patient satisfaction tracking for healthcare organizations seeking to enhance operational efficiency and patient convenience.
